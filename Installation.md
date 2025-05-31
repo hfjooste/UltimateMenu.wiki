@@ -1,4 +1,4 @@
-### Engine Plugin
+## Engine Plugin
 <i><strong>* The same process needs to be repeated whenever you want to update the plugin</strong></i>
 <ol>
     <li>Download the latest release from <a href="https://github.com/hfjooste/UltimateMenu/releases" target="_blank">GitHub</a></li>
@@ -11,7 +11,7 @@
     <li>Restart Unreal Engine</li>
 </ol>
 
-### Project Plugin
+## Project Plugin
 <i><strong>* The same process needs to be repeated whenever you want to update the plugin</strong></i>
 <ol>
     <li>Download the latest release from <a href="https://github.com/hfjooste/UltimateMenu/releases" target="_blank">GitHub</a></li>
@@ -24,7 +24,7 @@
     <li>Restart Unreal Engine</li>
 </ol>
 
-### Project Submodule
+## Project Submodule
 <ol>
     <li>Open your terminal</li>
     <li>Navigate to the project directory</li>
@@ -35,7 +35,7 @@
     <li>Restart Unreal Engine</li>
 </ol>
 
-### Updating Project Submodule
+## Updating Project Submodule
 <ol>
     <li>Open your terminal</li>
     <li>Navigate to the <code>Plugins/UltimateMenu</code> directory in your project</li>
